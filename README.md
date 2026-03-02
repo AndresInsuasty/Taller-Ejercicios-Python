@@ -148,11 +148,11 @@ A continuación se listan los 30 ejercicios. **Debe escribir el valor exacto de 
 | 23 | ¿Cuántos registros tienen nombre "Carlos" y viven en "Cali"? | `Se encontraron 153 registros con nombre 'Carlos' que viven en la ciudad de Cali` |
 | 24 | ¿Cuántos registros tienen nombre "Ana" y son "Medico"? | `Existen 142 registros donde el nombre es 'Ana' y la profesión corresponde a 'Medico'.` |
 | 25 | ¿Cuántos registros tienen profesión "Abogado" y salario > 10,000,000? | `Hay 2789 registros cuya profesión es 'Abogado' y poseen un salario superior a 10,000,000.` |
-| 26 | ¿Cuántos registros tienen ciudad "Barranquilla", activos y nacidos después de 1980? | `PENDIENTE` |
-| 27 | ¿Cuál es la ciudad con más "Ingenieros"? | `PENDIENTE` |
-| 28 | ¿Cuál es la profesión con el salario promedio más alto? | `PENDIENTE` |
-| 29 | ¿Cuántos registros tienen email con dominio "gmail.com"? | `PENDIENTE` |
-| 30 | ¿Cuántos registros tienen nombre "Jose" y apellido "Garcia"? | `PENDIENTE` |
+| 26 | ¿Cuántos registros tienen ciudad "Barranquilla", activos y nacidos después de 1980? | `Se encontraron 1691 personas activas que viven en Barranquilla y nacieron después de 1980.` |
+| 27 | ¿Cuál es la ciudad con más "Ingenieros"? | `La ciudad con mayor cantidad de Ingenieros es 'Popayan', con 454 registros.` |
+| 28 | ¿Cuál es la profesión con el salario promedio más alto? | `La profesión con el salario promedio más alto es 'Carpintero@', con un promedio de 9016948.96.` |
+| 29 | ¿Cuántos registros tienen email con dominio "gmail.com"? | `Existen 52789 registros cuyo correo electrónico pertenece al dominio 'gmail.com'.` |
+| 30 | ¿Cuántos registros tienen nombre "Jose" y apellido "Garcia"? | `Se encontraron 96 registros correspondientes a personas llamadas 'Jose Garcia'.` |
 
 ---
 
