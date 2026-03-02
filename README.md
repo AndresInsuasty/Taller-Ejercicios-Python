@@ -144,10 +144,10 @@ A continuación se listan los 30 ejercicios. **Debe escribir el valor exacto de 
 | 19 | ¿Cuántos registros tienen fecha de nacimiento con formato diferente a YYYY-MM-DD? | `Se encontraron 89823 registros con formato de fecha diferente a AAAA-MM-DD o inválido.` |
 | 20 | ¿Cuántas personas nacieron entre 1990 y 2000 (inclusive)? | `El número de personas nacidas entre 1990 y 2000 (inclusive) es: 37518` |
 | 21 | ¿Cuántas personas nacieron antes de 1960? | `La cantidad de personas nacidas antes del año 1960 es: 46713.` |
-| 22 | ¿Cuántas personas tienen más de 50 años (fecha actual: 2026-02-26)? | `PENDIENTE` |
-| 23 | ¿Cuántos registros tienen nombre "Carlos" y viven en "Cali"? | `PENDIENTE` |
-| 24 | ¿Cuántos registros tienen nombre "Ana" y son "Medico"? | `PENDIENTE` |
-| 25 | ¿Cuántos registros tienen profesión "Abogado" y salario > 10,000,000? | `PENDIENTE` |
+| 22 | ¿Cuántas personas tienen más de 50 años (fecha actual: 2026-02-26)? | `A la fecha 2026-02-26, existen 98214 personas con más de 50 años.` |
+| 23 | ¿Cuántos registros tienen nombre "Carlos" y viven en "Cali"? | `Se encontraron 153 registros con nombre 'Carlos' que viven en la ciudad de Cali` |
+| 24 | ¿Cuántos registros tienen nombre "Ana" y son "Medico"? | `Existen 142 registros donde el nombre es 'Ana' y la profesión corresponde a 'Medico'.` |
+| 25 | ¿Cuántos registros tienen profesión "Abogado" y salario > 10,000,000? | `Hay 2789 registros cuya profesión es 'Abogado' y poseen un salario superior a 10,000,000.` |
 | 26 | ¿Cuántos registros tienen ciudad "Barranquilla", activos y nacidos después de 1980? | `PENDIENTE` |
 | 27 | ¿Cuál es la ciudad con más "Ingenieros"? | `PENDIENTE` |
 | 28 | ¿Cuál es la profesión con el salario promedio más alto? | `PENDIENTE` |
